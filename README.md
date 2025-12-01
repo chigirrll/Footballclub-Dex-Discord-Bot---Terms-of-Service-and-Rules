@@ -1,6 +1,6 @@
 # Footballclub Dex Discord Bot - Terms of Service and Rules
 
-Welcome to Footballclub Dex, the interactive clubball-catching and trading Discord bot! Before you start using FC Dex, please carefully read and agree to the following Terms of Service and Rules. By using Footballclub Dex, you indicate your acceptance of these terms and your commitment to adhere to the rules.
+Welcome to Footballclub Dex, the interactive clubball-catching and trading Discord bot! Before you start using Footballclub Dex, please carefully read and agree to the following Terms of Service and Rules. By using Footballclub Dex, you indicate your acceptance of these terms and your commitment to adhere to the rules.
 
 ## Glossary
 
