@@ -84,13 +84,13 @@ No other scam reports or trade disputes will be honored. Users are encouraged to
 
 #### **Cross Trading**
 
-Cross-trading refers to the act of trading FC Dex collectibles, items, or assets for:
+Cross-trading refers to the act of trading Footballclub Dex collectibles, items, or assets for:
 
 - Items, currency, or assets that do not belong to the bot.
 - Real-world money or financial transactions.
 - Exclusive access to a place.
 - Entrance to events or giveaways.
-- Any item or asset outside of the FC Dex ecosystem.
+- Any item or asset outside of the Footballclub Dex ecosystem.
 
 Cross-trading is strictly forbidden **for any user with no exception** and will be severly punished.
 
@@ -131,7 +131,7 @@ The severity of actions taken will be determined by the bot administrators and m
 ## **10. Reporting Violations:**
 - If you witness any violations of these terms and rules, please report them to the bot administrators or moderators. Failure to do so may result in possible action, not limited to blacklisting.
 
-By using Footballclub Dex, you agree to abide by these terms and rules. Failure to comply with these rules may result in warnings, temporary or permanent bans, or other appropriate actions determined by the bot administrators and moderators. Remember that FC Dex is meant to be a fun and engaging experience for everyone. Enjoy catching and trading clubballs responsibly!
+By using Footballclub Dex, you agree to abide by these terms and rules. Failure to comply with these rules may result in warnings, temporary or permanent bans, or other appropriate actions determined by the bot administrators and moderators. Remember that Footballclub Dex is meant to be a fun and engaging experience for everyone. Enjoy catching and trading clubballs responsibly!
 
 <hr>
 
@@ -142,7 +142,7 @@ If you want a re-evaluation of your case, you may do so by submitting a ticket i
 - Do not send an appeal twice
 - Do not send an appeal for someone else, only the concerned user may do so
 - Do not send troll requests, as that may result in a ban
-- Denied requests are permanent, unless specified otherwise by the FC Dex moderation team. Do not send more requests afterwards.
+- Denied requests are permanent, unless specified otherwise by the Footballclub Dex moderation team. Do not send more requests afterwards.
 
 The Footballclub Dex moderation team has the right to accept, deny or ignore any request, with or without reason. You may not be notified about the decision of the team. The availability of the appeals, including the Google Forms, is not guaranteed.
 
